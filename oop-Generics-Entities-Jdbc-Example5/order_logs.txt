@@ -1,0 +1,16 @@
+
+1 1 1.0
+5 5 100.0
+apple -> Apple Teknoloji ticaret tamamlandı.
+apple -> Apple Teknoloji ticaret tamamlandı.
+apple -> Apple Teknoloji ticaret tamamlandı.
+apple -> Apple Teknoloji ticaret tamamlandı.
+apple -> Apple Teknoloji ticaret tamamlandı.
+Samsung Tedarik -> Samsung Tedarik ticaret tamamlandı.
+Apple -> Samsung ticaret tamamlandı.
+Samsung Tedarik -> Samsung Tedarik ticaret tamamlandı.
+Apple -> Samsung ticaret tamamlandı.
+Samsung Tedarik -> Samsung Tedarik ticaret tamamlandı.
+Apple -> Samsung ticaret tamamlandı.
+Samsung Tedarik -> Samsung Tedarik ticaret tamamlandı.
+Apple -> Samsung ticaret tamamlandı.
